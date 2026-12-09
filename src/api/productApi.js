@@ -24,7 +24,7 @@ export const getAllProduct = async(data)=>{
 export const getOneProduct = async(id)=>{
     try {
         const res = await api.get(`/${id}`)
-        return res
+        return res.data
     } catch (error) {
         console.error(error.message)
     }
